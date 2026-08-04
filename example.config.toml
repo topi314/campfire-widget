@@ -1,0 +1,13 @@
+dev = false
+
+[log]
+level = "info"
+format = "text"
+add_source = false
+
+[server]
+addr = ":8080"
+public_url = "http://localhost:8080"
+
+[api]
+base_url = "https://cmpf-tools.de/"

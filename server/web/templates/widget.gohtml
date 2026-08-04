@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"{{if ne .Theme "auto"}} data-theme="{{.Theme}}"{{end}}>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{if .ClubName}}{{.ClubName}} — {{end}}Upcoming Events</title>
+    <link rel="stylesheet" href="/static/styles/{{.Style}}.css">
+</head>
+<body>
+<main class="widget">
+    <header class="widget__header">
+        {{if .ClubName}}
+            <p class="widget__eyebrow">{{.ClubName}}</p>
+        {{end}}
+        <h1 class="widget__title">Upcoming Events</h1>
+    </header>
+
+    {{if .Error}}
+        <p class="widget__message widget__message--error" role="alert">{{.Error}}</p>
+    {{else if .Empty}}
+        <p class="widget__message">No upcoming events right now.</p>
+    {{else}}
+        <ul class="event-list">
+            {{range .Events}}
+                <li class="event">
+                    {{if .CoverPhotoURL}}
+                        <img class="event__cover" src="{{.CoverPhotoURL}}" alt="" loading="lazy" width="72" height="72">
+                    {{end}}
+                    <div class="event__body">
+                        <a class="event__name" href="{{.URL}}" target="_blank" rel="noopener noreferrer">{{.Name}}</a>
+                        {{if .CampfireLiveEvent}}
+                            <p class="event__live">{{.CampfireLiveEvent}}</p>
+                        {{end}}
+                        <p class="event__time" data-time="{{.TimeISO}}">{{formatTime .Time}}</p>
+                        {{if .Address}}
+                            <p class="event__address">{{.Address}}</p>
+                        {{end}}
+                        {{if gt .Accepted 0}}
+                            <p class="event__meta">{{.Accepted}} going</p>
+                        {{end}}
+                        <a class="event__cta" href="{{.URL}}" target="_blank" rel="noopener noreferrer">View meetup</a>
+                    </div>
+                </li>
+            {{end}}
+        </ul>
+    {{end}}
+</main>
+<script src="/static/widget.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+github.com/BurntSushi/toml v1.5.0 h1:W5quZX/G/csjUnuI8SUYlsHs9M38FC7znL0lIO+DvMg=
+github.com/BurntSushi/toml v1.5.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
+github.com/BurntSushi/toml v1.6.0 h1:dRaEfpa2VI55EwlIW72hMRHdWouJeRF7TPYhI+AUQjk=
+github.com/BurntSushi/toml v1.6.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
+github.com/topi314/goreload v0.0.0-20251020232344-560d00e2bb71 h1:2mAtBDeY9sQSrMFcob85kbbRBTB4VAAU9e66Rx9gh+A=
+github.com/topi314/goreload v0.0.0-20251020232344-560d00e2bb71/go.mod h1:u8O9ysaQJtViX0B5Id7IjukL6Duf0FP717EvoXNKR7g=
