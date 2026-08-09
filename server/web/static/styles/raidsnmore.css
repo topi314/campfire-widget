@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+
 :root {
     color-scheme: light dark;
     --bg: #dceef8;
@@ -16,7 +18,7 @@
     --danger: #c2410c;
     --shadow: none;
     --radius: 18px;
-    --font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --font: "Lato", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     --pad: 0.9rem;
     --cover: 3.5rem;
 }
