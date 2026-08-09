@@ -27,7 +27,7 @@ docker compose up -d --build
 | Param      | Required | Default   | Description                                          |
 |------------|----------|-----------|------------------------------------------------------|
 | `club`     | yes      | —         | Club UUID                                            |
-| `style`    | no       | `default` | Layout stylesheet: `default`, `compact`, or `pegcity` |
+| `style`    | no       | `default` | Layout stylesheet: `default`, `compact`, `pegcity`, or `raidsnmore` |
 | `theme`    | no       | `auto`    | Color scheme: `auto` (system), `light`, or `dark`    |
 | `timezone` | no       | `UTC`     | Timezone forwarded to the API                        |
 | `limit`    | no       | `10`      | Max events to show (1–50)                            |
