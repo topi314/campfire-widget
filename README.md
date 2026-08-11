@@ -24,13 +24,23 @@ docker compose up -d --build
 
 ## Query parameters
 
-| Param      | Required | Default   | Description                                          |
-|------------|----------|-----------|------------------------------------------------------|
-| `club`     | yes      | —         | Club UUID                                            |
-| `style`    | no       | `default` | Layout stylesheet: `default`, `compact`, `pegcity`, or `raidsnmore` |
-| `theme`    | no       | `auto`    | Color scheme: `auto` (system), `light`, or `dark`    |
-| `timezone` | no       | `UTC`     | Timezone forwarded to the API                        |
-| `limit`    | no       | `10`      | Max events to show (1–50)                            |
+| Param      | Required | Default   | Description                                       |
+|------------|----------|-----------|---------------------------------------------------|
+| `club`     | yes      | —         | Club UUID                                         |
+| `style`    | no       | `default` | Layout stylesheet (see [Styles](#styles))         |
+| `theme`    | no       | `auto`    | Color scheme: `auto` (system), `light`, or `dark` |
+| `timezone` | no       | `UTC`     | Timezone forwarded to the API                     |
+| `limit`    | no       | `10`      | Max events to show (1–50)                         |
+
+## Styles
+
+| Style            | Description                                               |
+|------------------|-----------------------------------------------------------|
+| `default`        | Warm neutral cards with terracotta accents                |
+| `compact`        | Minimal list layout for tight embeds                      |
+| `pegcity`        | Near-black / orange bordered for PegCity                  |
+| `raidsnmore`     | Soft blue gradient with rounded Lato cards for RaidsNmore |
+| `pogo-offenbach` | Mint / forest green for PoGo Offenbach                    |
 
 ## Embed
 
