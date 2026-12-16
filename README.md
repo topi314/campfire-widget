@@ -1,5 +1,7 @@
 # campfire-widget
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/topi3141)
+
 Embeddable upcoming Campfire events widget. Fetches club events from [campfire-tools](https://github.com/topi314/campfire-tools) and renders them as plain HTML for iframe embeds.
 
 ## Quick start
